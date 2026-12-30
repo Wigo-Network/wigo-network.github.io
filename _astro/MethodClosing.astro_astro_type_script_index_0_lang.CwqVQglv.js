@@ -1,0 +1,1 @@
+import{t as e}from"./duo.D8dt2y2Q.js";document.querySelectorAll(`[data-duo]`).forEach(e);

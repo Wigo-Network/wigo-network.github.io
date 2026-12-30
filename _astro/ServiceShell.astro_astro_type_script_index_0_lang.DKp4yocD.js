@@ -1,0 +1,1 @@
+import{t as e}from"./page.ChChpb3r.js";var t=document.querySelector(`[data-service]`);t&&e(t,[...document.querySelectorAll(`.svc, .contact, [data-footer]`)]);

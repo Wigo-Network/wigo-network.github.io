@@ -1,0 +1,1 @@
+import{t as e}from"./call.BiyTVvsx.js";import{a as t}from"./folds.DPCMhgyr.js";if(!t()){let t=[...document.querySelectorAll(`.compare tbody tr`)];for(let e of t)e.classList.add(`attend`);e(t,{rootMargin:`0px 0px -4% 0px`},e=>e.classList.remove(`attend`))}

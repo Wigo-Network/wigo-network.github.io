@@ -1,0 +1,1 @@
+import{n as e}from"./ads.BgJzAtTS.js";var t=document.querySelector(`.ph-l`);t&&e(t);

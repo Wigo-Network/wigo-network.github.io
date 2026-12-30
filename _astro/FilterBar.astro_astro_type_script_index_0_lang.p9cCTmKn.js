@@ -1,0 +1,1 @@
+var e=document.querySelectorAll(`[data-filter-value]`);for(let t of e)t.addEventListener(`click`,()=>{for(let n of e)n.setAttribute(`aria-pressed`,String(n===t));let{filterValue:n}=t.dataset;for(let e of document.querySelectorAll(`[data-filter-item]`))e.hidden=!!n&&e.dataset.filterItem!==n});

@@ -1,0 +1,1 @@
+import{t as e}from"./social.B7-5A1zi.js";import{t}from"./stage.gAyissqj.js";var n=document.querySelector(`.svc`);n&&t(n,e(n));

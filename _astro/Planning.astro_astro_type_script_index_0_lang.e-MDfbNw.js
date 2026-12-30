@@ -1,0 +1,1 @@
+import{r as e}from"./social.B7-5A1zi.js";var t=document.querySelector(`.planning`);t&&e(t);

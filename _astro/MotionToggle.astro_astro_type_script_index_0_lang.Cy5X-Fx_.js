@@ -1,0 +1,1 @@
+var e=document.documentElement,t=document.querySelector(`[data-motion-toggle]`);function n(){t?.setAttribute(`aria-pressed`,String(e.dataset.motion===`reduced`))}t?.addEventListener(`click`,()=>{let t=e.dataset.motion===`reduced`?`full`:`reduced`;e.dataset.motion=t;try{localStorage.setItem(`motion`,t)}catch{}n()}),n();
