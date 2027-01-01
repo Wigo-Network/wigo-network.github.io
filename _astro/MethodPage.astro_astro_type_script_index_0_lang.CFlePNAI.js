@@ -1,0 +1,1 @@
+import{t as e}from"./page.ChChpb3r.js";var t=document.querySelector(`[data-methode]`);if(t){e(t,[...document.querySelectorAll(`.ouverture, .duo, [data-footer]`)]);let n=new IntersectionObserver(e=>e.forEach(({isIntersecting:e,target:t})=>{e&&(t.classList.add(`vu`),n.unobserve(t))}),{threshold:.45});t.querySelectorAll(`.carre`).forEach(e=>n.observe(e))}
