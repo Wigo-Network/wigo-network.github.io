@@ -1,0 +1,1 @@
+import{C as e,E as t,T as n,s as r,t as i}from"./format.BWl0DTNT.js";function a(a){let o=new Date;for(let s of a.querySelectorAll(`[data-tag-lot]`)){let a=t.find(({id:e})=>e===s.dataset.tagLot);if(!a)continue;let c=r(a,o,n),l=s.querySelector(`[data-tag-note]`);s.querySelector(`[data-tag-amount]`).textContent=i(e(a,o,n).amount),l.textContent=c,l.hidden=!c}}export{a as t};
