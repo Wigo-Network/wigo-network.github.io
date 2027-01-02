@@ -1,0 +1,1 @@
+import{t as e}from"./page.ChChpb3r.js";var t=document.querySelector(`[data-apropos]`);if(t){e(t,[...document.querySelectorAll(`.haut, .fin, [data-footer]`)]);let n=new IntersectionObserver(e=>e.forEach(({isIntersecting:e,target:t})=>{e&&(t.classList.add(`vu`),n.unobserve(t))}),{threshold:.35});t.querySelectorAll(`[data-vu]`).forEach(e=>n.observe(e))}

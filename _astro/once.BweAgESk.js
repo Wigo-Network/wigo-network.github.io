@@ -1,0 +1,1 @@
+function e(e){let t=new IntersectionObserver(e=>e.forEach(({isIntersecting:e,target:n})=>{e&&(n.classList.add(`vu`),t.unobserve(n))}),{threshold:.35});e.querySelectorAll(`[data-vu]`).forEach(e=>t.observe(e))}export{e as t};

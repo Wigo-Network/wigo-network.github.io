@@ -1,0 +1,1 @@
+import{t as e}from"./page.ChChpb3r.js";import{t}from"./once.BweAgESk.js";var n=document.querySelector(`[data-realisation]`);n&&(e(n,[...document.querySelectorAll(`.ouvre, [data-footer]`)]),t(n));
