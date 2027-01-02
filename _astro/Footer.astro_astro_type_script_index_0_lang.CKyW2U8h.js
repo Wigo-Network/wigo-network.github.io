@@ -1,0 +1,1 @@
+import{t as e}from"./message.BVcN8qWy.js";var t=document.querySelector(`[data-footer]`),n=t?.querySelector(`[data-answer]`);t&&n&&new IntersectionObserver(([r],i)=>{r?.isIntersecting&&(i.disconnect(),n.textContent=e(new Date),t.classList.add(`vu`))},{threshold:.2}).observe(t);
